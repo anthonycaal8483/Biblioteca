@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\bin\Debug\net9.0\Biblioteca.exe
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\bin\Debug\net9.0\Biblioteca.deps.json
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\bin\Debug\net9.0\Biblioteca.runtimeconfig.json
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\bin\Debug\net9.0\Biblioteca.dll
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\bin\Debug\net9.0\Biblioteca.pdb
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.AssemblyInfo.cs
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.dll
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\refint\Biblioteca.dll
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.pdb
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\Biblioteca.genruntimeconfig.cache
+C:\Users\HP\Desktop\Ejercicio Poo\Biblioteca\obj\Debug\net9.0\ref\Biblioteca.dll
